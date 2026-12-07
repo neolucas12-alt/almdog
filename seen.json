@@ -111,6 +111,14 @@
     "state": "모집중",
     "title": "Full Custom 반도체 설계 기초 실습 교육"
   },
+  "ksia002-639": {
+    "state": "모집전",
+    "title": "반도체 소자 이해 및 MOSCAP 제조 실습"
+  },
+  "ksia002-640": {
+    "state": "모집마감",
+    "title": "반도체 Photo/Plasma/Etch 공정특화 과정"
+  },
   "yonsei-ee-476499": {
     "state": "-",
     "title": "[KT&G] 2026년 하반기 KT&G 신입/경력사원 채용(~8/26(수) 15시까지)"
@@ -314,5 +322,9 @@
   "yonsei-ee-486272": {
     "state": "-",
     "title": "2027 HD현대 'Future Builders 채용' 런치설명회 및 채용상담회 (12/9)"
+  },
+  "yonsei-ee-486479": {
+    "state": "-",
+    "title": "삼성전자 네크워크 사업부 박사 채용 안내"
   }
 }
